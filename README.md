@@ -12,10 +12,10 @@ Adapted from the Coursera guided project *Build a Machine Learning Web App with 
 
 ## Features
 
-- Dark-mode Streamlit interface with subtle visual polish
+- Dark theme with model controls in the sidebar
 - Sidebar-based classifier selection and parameter tuning
 - Compact hover help using native Streamlit widget help text
-- Stable cached dataset loading and structured train/evaluate flow
+- Cached dataset loading for repeated experiments
 - `st.metric` cards for accuracy, precision, and recall
 - Visual diagnostics for confusion matrix, ROC curve, and precision-recall curve
 - Dataset preview and feature overview sections
@@ -30,7 +30,6 @@ Adapted from the Coursera guided project *Build a Machine Learning Web App with 
 - Matplotlib
 
 ## Screenshots
-
 
 ### Model Evaluation
 
@@ -68,14 +67,14 @@ streamlit-ml-classifier-app/
 - Reported accuracy, precision, and recall
 - Displayed confusion matrix, ROC curve, and precision-recall curve
 
-### Portfolio Enhancements Added
+### Changes I Made
 
-- Rebuilt the app with a cleaner layout and more polished dark theme
-- Improved code organization with reusable functions and clearer naming
-- Added better sectioning, summary cards, and main/sidebar flow
-- Updated plotting and presentation for a more professional visual result
+- Added a dark theme and moved model settings into the sidebar
+- Split training and evaluation into reusable functions
+- Added summary cards so you can compare accuracy, precision and recall at a glance
+- Grouped the evaluation plots alongside the metrics
 - Added concise help text throughout the interface
-- Improved repository structure, README quality, and licensing
+- Kept the original implementation in `base_app.py` for comparison
 
 ## Setup
 
@@ -119,7 +118,6 @@ Then open the local Streamlit URL shown in your terminal.
 ## Author
 
 **Omar Nayyar**  
-Machine learning and software portfolio project built from an original Coursera guided exercise.
 
 ## License
 
