@@ -1,32 +1,14 @@
 # Mushroom Classifier Studio
 
-A portfolio-ready Streamlit machine learning app based on the Coursera guided project **"Build a Machine Learning Web App with Streamlit and Python."**
+**Python · Streamlit · Supervised learning**
 
-This upgraded version keeps the original learning objective intact while improving the code structure, interface design, documentation, and overall presentation. The result is a cleaner and more professional project for GitHub, LinkedIn, CV, and freelance portfolio use.
+Compare logistic regression, random forest and support vector machines on the same mushroom dataset. Change model settings and inspect how the errors shift using confusion matrices, ROC curves and precision-recall plots.
 
-## Overview
+[Setup](#setup) · [Run locally](#run-locally) · [Model comparisons](#screenshots) · [Project background](#guided-project-vs-enhancement)
 
-The app uses the mushroom classification dataset to compare three supervised learning models:
+![Classifier selection and model controls](assets/screenshots/home.png)
 
-- Support Vector Machine (SVM)
-- Logistic Regression
-- Random Forest
-
-Users can:
-
-- choose a classifier
-- adjust relevant hyperparameters
-- train and evaluate the model
-- review key metrics
-- inspect confusion matrix, ROC, and precision-recall plots
-
-## Why This Project Stands Out
-
-- Preserves the original guided-project logic for honest before-and-after comparison
-- Presents the workflow in a cleaner dark-themed UI with stronger hierarchy and spacing
-- Adds practical help text for classifiers, hyperparameters, metrics, and plots
-- Organizes the code more clearly for readability and maintenance
-- Feels like a thoughtful student portfolio project rather than a raw tutorial upload
+Adapted from the Coursera guided project *Build a Machine Learning Web App with Streamlit and Python*. I expanded the interface and separated model controls from the evaluation views.
 
 ## Features
 
@@ -49,9 +31,6 @@ Users can:
 
 ## Screenshots
 
-### Home and Controls
-
-![Home view](assets/screenshots/home.png)
 
 ### Model Evaluation
 
